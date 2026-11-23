@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="assets/logo.webp">
 <link rel="canonical" href="https://mdzafar864.github.io/BEU-Syllabus-Bot-Landing/">
 
-<!-- Open Graph (Facebook, WhatsApp, LinkedIn, Telegram previews) -->
+<!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BEU Syllabus Bot">
 <meta property="og:locale" content="en_IN">
@@ -38,16 +38,17 @@
 <meta name="twitter:image" content="https://mdzafar864.github.io/BEU-Syllabus-Bot-Landing/assets/og-image.png">
 <meta name="twitter:image:alt" content="BEU Syllabus Bot mascot — a robot reading a BEU syllabus book">
 
-<!-- Structured data (JSON-LD) -->
+<!-- Structured data (JSON-LD) — FIXED: all @id values now match -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://your-domain.example/#org",
+      "@id": "https://mdzafar864.github.io/BEU-Syllabus-Bot-Landing/#org",
       "name": "MZ Tech Solutions",
-      "url": "https://your-domain.example/"
+      "url": "https://mdzafar864.github.io/BEU-Syllabus-Bot-Landing/",
+      "logo": "https://mdzafar864.github.io/BEU-Syllabus-Bot-Landing/assets/logo.webp"
     },
     {
       "@type": "WebSite",
@@ -59,6 +60,7 @@
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://mdzafar864.github.io/BEU-Syllabus-Bot-Landing/#app",
       "name": "BEU Syllabus Bot",
       "applicationCategory": "EducationalApplication",
       "operatingSystem": "Telegram",
@@ -76,8 +78,11 @@
 
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q7YXXLZDBE"></script>
-<script src="js/analytics.js"></script>
+<script src="js/analytics.js" defer></script>
+
+<!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -87,7 +92,7 @@
 <nav class="nav">
   <div class="wrap nav-inner">
     <div class="brand">
-      <img src="assets/logo.webp" alt="BEU Syllabus Bot logo">
+      <img src="assets/logo.webp" alt="BEU Syllabus Bot logo" width="40" height="40">
       BEU Syllabus Bot
     </div>
     <a class="nav-cta" href="https://t.me/beu_syllabuss_bot" target="_blank" rel="noopener">Open on Telegram</a>
@@ -111,9 +116,9 @@
           <span class="hero-note">Free forever · No sign-up · Works inside Telegram</span>
         </div>
         <div class="trust-row">
-          <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg> All branches, all 8 semesters</span>
-          <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg> Direct PDF, no ads</span>
-          <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg> Replies in seconds</span>
+          <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> All branches, all 8 semesters</span>
+          <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Direct PDF, no ads</span>
+          <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Replies in seconds</span>
         </div>
       </div>
       <div class="hero-art">
@@ -150,25 +155,25 @@
       <h2>Everything you need from a syllabus, nothing you don't.</h2>
       <div class="feature-grid">
         <div class="feature-card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h8l-1 8 10-12h-8l1-8Z"/></svg></div>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2 3 14h8l-1 8 10-12h-8l1-8Z"/></svg></div>
           <h3>Instant semester-wise syllabus</h3>
           <p>Pick your branch and semester and get the exact, up-to-date BEU syllabus — no digging through university notices or outdated forwarded files.</p>
         </div>
         <div class="feature-card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></div>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></div>
           <h3>Direct PDF downloads</h3>
           <p>Every syllabus arrives as a clean, downloadable PDF right inside your chat — save it, print it, or forward it to your classmates in one tap.</p>
         </div>
         <div class="feature-card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
           <h3>24/7 availability</h3>
           <p>Exam prep doesn't run on office hours. The bot replies at 2 PM or 2 AM, the night before your exam or the first week of the semester.</p>
         </div>
       </div>
       <div class="feature-secondary">
-        <span class="feature-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg> Covers every BEU-affiliated branch</span>
-        <span class="feature-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg> No app install, runs inside Telegram</span>
-        <span class="feature-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg> Zero clutter, zero login forms</span>
+        <span class="feature-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Covers every BEU-affiliated branch</span>
+        <span class="feature-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> No app install, runs inside Telegram</span>
+        <span class="feature-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Zero clutter, zero login forms</span>
       </div>
     </div>
   </section>
@@ -215,7 +220,7 @@
 
 <footer>
   <div class="wrap footer-inner">
-       <p class="footer-copy">&copy; 2026 MZ Tech Solutions. All Rights Reserved.</p>
+    <p class="footer-copy">&copy; 2026 MZ Tech Solutions. All Rights Reserved.</p>
   </div>
 </footer>
 
