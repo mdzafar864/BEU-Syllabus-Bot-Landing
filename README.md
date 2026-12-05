@@ -10,7 +10,7 @@
 This repository contains the official landing page for the bot.
 
 **👉 Try it now: [t.me/beu_syllabuss_bot](https://t.me/beu_syllabuss_bot)**
-**🌐 Website: [https://mdzafar864.github.io/BEU-Syllabus-Bot-Landing/](https://mdzafar864.github.io/BEU-Syllabus-Bot-Landing/)**
+**🌐 Website: [BEU Syllabus Bot Landing page](https://mdzafar864.github.io/BEU-Syllabus-Bot-Landing/)**
 
 ---
 
